@@ -1,0 +1,118 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Machine Learning & Data Science
+models/*.h5
+models/*.hdf5
+models/*.pkl
+models/*.joblib
+models/*.ckpt
+*.weights
+checkpoints/
+
+# Large data files - Keep small sample data for demo
+dataset/Drone_Image_2022/
+dataset/labelled_rgb/
+dataset/stacked_images/*.npy
+dataset/aligned_masks/*.npy
+*.tif
+*.tiff
+
+# Training outputs - Keep sample outputs for documentation
+training_history_*.png
+training_log_*.csv
+best_*_model_*.h5
+segmentation_confusion_matrix.png
+segmentation_predictions.png
+prediction_*.png
+results_*.json
+batch_prediction_summary.json
+
+# Test outputs
+test_report.json
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Claude workspace
+/.claude
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Logs
+logs/
+*.log
+
+# System files
+*.cache
+.pytest_cache/

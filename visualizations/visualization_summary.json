@@ -1,0 +1,45 @@
+{
+  "report_date": "2025-10-19T23:10:01.964787",
+  "sample_date": "12-8-22",
+  "available_dates": [
+    "12-8-22",
+    "13-7-22",
+    "20-9-22",
+    "29-6-22",
+    "7-9-22"
+  ],
+  "total_samples": 5,
+  "spectral_bands": [
+    {
+      "name": "Blue",
+      "wavelength": "450-495 nm",
+      "color": "blue"
+    },
+    {
+      "name": "Green",
+      "wavelength": "495-570 nm",
+      "color": "green"
+    },
+    {
+      "name": "Red",
+      "wavelength": "620-750 nm",
+      "color": "red"
+    },
+    {
+      "name": "Red Edge",
+      "wavelength": "705-745 nm",
+      "color": "darkred"
+    },
+    {
+      "name": "NIR",
+      "wavelength": "750-900 nm",
+      "color": "darkmagenta"
+    }
+  ],
+  "visualizations_created": [
+    "spectral_bands_12-8-22.png",
+    "rgb_composites_12-8-22.png",
+    "vegetation_indices_12-8-22.png",
+    "spectral_profiles_12-8-22.png"
+  ]
+}

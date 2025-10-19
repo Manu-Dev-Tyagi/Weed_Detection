@@ -1,0 +1,296 @@
+{
+  "processed_samples": [
+    {
+      "date": "13-7-22",
+      "stacked_path": "dataset/stacked_images/stacked_13-7-22.npy",
+      "mask_path": "dataset/aligned_masks/mask_13-7-22.npy",
+      "stacked_shape": [
+        512,
+        512,
+        4
+      ],
+      "mask_shape": [
+        512,
+        512
+      ],
+      "band_metadata": {
+        "bands": [
+          "blue",
+          "green",
+          "red",
+          "nir"
+        ],
+        "shapes": [
+          [
+            3847,
+            8137
+          ],
+          [
+            3847,
+            8137
+          ],
+          [
+            3847,
+            8137
+          ],
+          [
+            3847,
+            8137
+          ]
+        ],
+        "dtypes": [
+          "float32",
+          "float32",
+          "float32",
+          "float32"
+        ],
+        "final_shape": [
+          3847,
+          8137,
+          4
+        ],
+        "num_bands": 4
+      },
+      "num_weed_pixels": 76165,
+      "num_crop_pixels": 185979
+    },
+    {
+      "date": "29-6-22",
+      "stacked_path": "dataset/stacked_images/stacked_29-6-22.npy",
+      "mask_path": "dataset/aligned_masks/mask_29-6-22.npy",
+      "stacked_shape": [
+        512,
+        512,
+        4
+      ],
+      "mask_shape": [
+        512,
+        512
+      ],
+      "band_metadata": {
+        "bands": [
+          "blue",
+          "green",
+          "red",
+          "nir"
+        ],
+        "shapes": [
+          [
+            3801,
+            6612
+          ],
+          [
+            3801,
+            6612
+          ],
+          [
+            3801,
+            6612
+          ],
+          [
+            3801,
+            6612
+          ]
+        ],
+        "dtypes": [
+          "float32",
+          "float32",
+          "float32",
+          "float32"
+        ],
+        "final_shape": [
+          3801,
+          6612,
+          4
+        ],
+        "num_bands": 4
+      },
+      "num_weed_pixels": 62423,
+      "num_crop_pixels": 199721
+    },
+    {
+      "date": "12-8-22",
+      "stacked_path": "dataset/stacked_images/stacked_12-8-22.npy",
+      "mask_path": "dataset/aligned_masks/mask_12-8-22.npy",
+      "stacked_shape": [
+        512,
+        512,
+        4
+      ],
+      "mask_shape": [
+        512,
+        512
+      ],
+      "band_metadata": {
+        "bands": [
+          "blue",
+          "green",
+          "red",
+          "nir"
+        ],
+        "shapes": [
+          [
+            4151,
+            7654
+          ],
+          [
+            4151,
+            7654
+          ],
+          [
+            4151,
+            7654
+          ],
+          [
+            4151,
+            7654
+          ]
+        ],
+        "dtypes": [
+          "float32",
+          "float32",
+          "float32",
+          "float32"
+        ],
+        "final_shape": [
+          4151,
+          7654,
+          4
+        ],
+        "num_bands": 4
+      },
+      "num_weed_pixels": 71733,
+      "num_crop_pixels": 190411
+    },
+    {
+      "date": "20-9-22",
+      "stacked_path": "dataset/stacked_images/stacked_20-9-22.npy",
+      "mask_path": "dataset/aligned_masks/mask_20-9-22.npy",
+      "stacked_shape": [
+        512,
+        512,
+        4
+      ],
+      "mask_shape": [
+        512,
+        512
+      ],
+      "band_metadata": {
+        "bands": [
+          "blue",
+          "green",
+          "red",
+          "nir"
+        ],
+        "shapes": [
+          [
+            4684,
+            6549
+          ],
+          [
+            4684,
+            6549
+          ],
+          [
+            4684,
+            6549
+          ],
+          [
+            4684,
+            6549
+          ]
+        ],
+        "dtypes": [
+          "float32",
+          "float32",
+          "float32",
+          "float32"
+        ],
+        "final_shape": [
+          4684,
+          6549,
+          4
+        ],
+        "num_bands": 4
+      },
+      "num_weed_pixels": 72718,
+      "num_crop_pixels": 189426
+    },
+    {
+      "date": "7-9-22",
+      "stacked_path": "dataset/stacked_images/stacked_7-9-22.npy",
+      "mask_path": "dataset/aligned_masks/mask_7-9-22.npy",
+      "stacked_shape": [
+        512,
+        512,
+        4
+      ],
+      "mask_shape": [
+        512,
+        512
+      ],
+      "band_metadata": {
+        "bands": [
+          "blue",
+          "green",
+          "red",
+          "nir"
+        ],
+        "shapes": [
+          [
+            4934,
+            7249
+          ],
+          [
+            4934,
+            7249
+          ],
+          [
+            4934,
+            7249
+          ],
+          [
+            4934,
+            7249
+          ]
+        ],
+        "dtypes": [
+          "float32",
+          "float32",
+          "float32",
+          "float32"
+        ],
+        "final_shape": [
+          4934,
+          7249,
+          4
+        ],
+        "num_bands": 4
+      },
+      "num_weed_pixels": 97950,
+      "num_crop_pixels": 164194
+    }
+  ],
+  "metadata": {
+    "total_dates": 5,
+    "target_size": [
+      512,
+      512
+    ],
+    "spectral_bands": [
+      "blue",
+      "green",
+      "red",
+      "red edge",
+      "nir"
+    ],
+    "band_wavelengths": {
+      "blue": "450-495 nm",
+      "green": "495-570 nm",
+      "red": "620-750 nm",
+      "red edge": "705-745 nm",
+      "nir": "750-900 nm"
+    },
+    "processing_date": "2025-10-19T22:51:20.430785"
+  }
+}
